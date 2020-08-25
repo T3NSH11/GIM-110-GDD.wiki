@@ -1,0 +1,1 @@
+The ball is the other object on the foreground of the game, it bounces in fixed timing, it changes color after every time it hits one of the blocks and interacts with the blocks to give the player score. The ball also interacts with the ground and ends the run if it hits it.
