@@ -1,5 +1,1 @@
-Retro bouncer is an endless running game based upon bouncing a ball off a Three-boxed platform (block)
-
-The game will be Fast-Paced, Tense, and consist of Quick decision making.(genre)
-
-Retro bouncer playthrough with 
+retro bouncer playthrough with a ball on the platform , players will have to attempt to bounce the ball on the platform whilst matching the colours in order to progress through the game
