@@ -1,1 +1,1 @@
-blocks
+The blocks are the platform on which the ball bounces, The platform is 3 different colored blocks linked together, the platform can be moved by the player and is the only thing that the player controls with the objective of having the ball hit the same colored block that the ball is. The block change position at random intervals to throw the player off.
