@@ -1,3 +1,3 @@
-The gameplay consists of the player taking control of three colored blocks, with the primary objective of keeping a ball in the air for as long as possible. 
+The gameplay consists of the player taking control of three colored blocks, with the primary objective of keeping a color-changing ball in the air for as long as possible. 
 
 The three blocks are red, blue, and green in color. In order to keep the ball in the air, the player must ensure that the ball will only hit the block that matches its own color in order to score points. For example, if the ball is red in color, once it begins its descent, the player must ensure that the ball falls onto the red block in order to score a point. 
