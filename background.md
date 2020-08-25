@@ -1,1 +1,1 @@
-The background is a retro cyberpunk/digital valley between two mountain ranges that change hight with the beat of the music
+The background is a retro cyberpunk/digital sun in the middle with a valley between two mountain ranges that change hight with the beat of the music.
